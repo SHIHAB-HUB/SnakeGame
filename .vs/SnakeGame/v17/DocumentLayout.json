@@ -42,8 +42,7 @@
               "RelativeToolTip": "SnakeGame\\Food.hpp",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-29T10:18:27.504Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T10:18:27.504Z"
             },
             {
               "$type": "Document",
@@ -55,8 +54,7 @@
               "RelativeToolTip": "SnakeGame\\Field.hpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T17:15:06.955Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T17:15:06.955Z"
             },
             {
               "$type": "Document",
@@ -66,7 +64,7 @@
               "RelativeDocumentMoniker": "SnakeGame\\SnakeGame.cpp",
               "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp",
               "RelativeToolTip": "SnakeGame\\SnakeGame.cpp",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC0AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACwAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-23T16:49:07.675Z",
               "EditorCaption": ""
@@ -81,8 +79,7 @@
               "RelativeToolTip": "SnakeGame\\Snake.hpp",
               "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAACBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T17:14:53.689Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T17:14:53.689Z"
             },
             {
               "$type": "Document",
@@ -94,8 +91,7 @@
               "RelativeToolTip": "SnakeGame\\Utility.hpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T16:51:28.637Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-23T16:51:28.637Z"
             }
           ]
         }
