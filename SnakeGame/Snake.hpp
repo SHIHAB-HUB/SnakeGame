@@ -17,28 +17,41 @@ enum class Direction {
 class Snake {
 	public:
 
-		double speed = 0.12;
+		double speed = 0.09;
 		Direction direction = Direction::Left;
 
-		std::deque<std::pair<int, int>> snake_body;
+		std::deque<std::pair<int, int>> snakeBody;
+
+		bool ate = false;
 
 		Snake() {
-			this->snake_body.push_front({ 16, 16 });
-			this->snake_body.push_back({ 15, 16 });
-			this->snake_body.push_back({ 14, 16 });
-
+			this->snakeBody.push_front({ 16, 16 });
+			this->snakeBody.push_back({ 15, 16 });
+			this->snakeBody.push_back({ 14, 16 });
 
 		}
 
 		void drawSnake() {
-			for (int i = 0; i < snake_body.size(); i++) {
-				DrawRectangle(snake_body[i].first * Field::side, snake_body[i].second * Field::side, Field::side, Field::side, BLUE);
+			for (int i = 0; i < snakeBody.size(); i++) {
+				DrawRectangle(snakeBody[i].first * Field::side, snakeBody[i].second * Field::side, Field::side, Field::side, BLUE);
 			}
 		}
 
-		void snakeMove() {
+		bool collisionVarification(int posX, int posY) {
+			for (int i = 0; i < snakeBody.size(); i++) {
+				if (snakeBody[i].first == posX && snakeBody[i].second == posY) {
+					return true;
+				}
+			}
+			return false;
+		}
+
+		void snakeMove(int foodPosX, int foodPosY) {
+
+			
+
 			if (eventTriggered(speed)) {
-				std::pair<int, int> newHead = snake_body.front();
+				std::pair<int, int> newHead = snakeBody.front();
 				if (direction == Direction::Left){
 					newHead.first--;
 
@@ -52,10 +65,17 @@ class Snake {
 				else if (direction == Direction::Down) {
 					newHead.second++;
 				}
-				snake_body.push_front(newHead);
-				snake_body.pop_back();
+				snakeBody.push_front(newHead);
+
+				if (!(foodPosX == snakeBody[0].first && foodPosY == snakeBody[0].second)) {
+					snakeBody.pop_back();
+				}
+				else {
+					ate = true;
+				}
 			}
 		}
+
 
 		void handleInput() {
 			if ((IsKeyDown(KEY_RIGHT) || IsKeyDown(KEY_D)) && direction != Direction::Left) {
@@ -72,6 +92,8 @@ class Snake {
 				direction = Direction::Up;
 			}
 		}
+
+
 };
 
 #endif 

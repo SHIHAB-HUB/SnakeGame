@@ -3,6 +3,8 @@
 #include "Utility.hpp"
 #include "Field.hpp"
 #include "Snake.hpp"
+#include "Food.hpp"
+
 
 
 
@@ -15,6 +17,7 @@ int main()
 
 	Field field;
 	Snake snake;
+	Food food(&snake);
 
 	while(!WindowShouldClose())
 	{
@@ -23,9 +26,14 @@ int main()
 			ClearBackground(RAYWHITE);
 			field.drawField();
 			snake.drawSnake();
-			snake.snakeMove();
+			food.drawFood();
+			snake.snakeMove(food.posX, food.posY);
 			snake.handleInput();
-		
+			if (snake.ate) {
+				food.generateFood();
+				snake.ate = false;
+			}
+
 
 		EndDrawing();
 	}
