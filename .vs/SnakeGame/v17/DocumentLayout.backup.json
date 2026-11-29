@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\Snake.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\SnakeGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\Snake.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Field.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -30,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
@@ -40,7 +40,7 @@
               "RelativeDocumentMoniker": "SnakeGame\\Food.hpp",
               "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Food.hpp",
               "RelativeToolTip": "SnakeGame\\Food.hpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-29T10:18:27.504Z",
               "EditorCaption": ""
@@ -60,26 +60,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "SnakeGame.cpp",
               "DocumentMoniker": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp",
               "RelativeDocumentMoniker": "SnakeGame\\SnakeGame.cpp",
               "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp",
               "RelativeToolTip": "SnakeGame\\SnakeGame.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC0AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-23T16:49:07.675Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Snake.hpp",
               "DocumentMoniker": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp",
               "RelativeDocumentMoniker": "SnakeGame\\Snake.hpp",
               "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp",
               "RelativeToolTip": "SnakeGame\\Snake.hpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAACBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-23T17:14:53.689Z",
               "EditorCaption": ""

@@ -25,14 +25,21 @@ class Snake {
 		bool ate = false;
 
 		Snake() {
-			this->snakeBody.push_front({ 16, 16 });
-			this->snakeBody.push_back({ 15, 16 });
-			this->snakeBody.push_back({ 14, 16 });
+			reset();
 
 		}
 
+		void reset() {
+			snakeBody.clear();
+			direction = Direction::Left;
+			snakeBody.push_front({ 16, 16 });
+			snakeBody.push_back({ 17, 16 });
+			snakeBody.push_back({ 18, 16 });
+		}
+
 		void drawSnake() {
-			for (int i = 0; i < snakeBody.size(); i++) {
+			DrawRectangle(snakeBody[0].first * Field::side, snakeBody[0].second * Field::side, Field::side, Field::side, Color{ 2, 81, 161, 255 });
+			for (int i = 1; i < snakeBody.size(); i++) {
 				DrawRectangle(snakeBody[i].first * Field::side, snakeBody[i].second * Field::side, Field::side, Field::side, BLUE);
 			}
 		}
@@ -91,6 +98,20 @@ class Snake {
 			if ((IsKeyDown(KEY_UP) || IsKeyDown(KEY_W)) && direction != Direction::Down) {
 				direction = Direction::Up;
 			}
+
+
+		}
+
+		bool snakeCollision() {
+			for (int i = 1; i < snakeBody.size(); i++) {
+				if (snakeBody[i].first == snakeBody[0].first && snakeBody[i].second == snakeBody[0].second) {
+					return true;
+				}
+			}
+			if (snakeBody[0].first < 0 || snakeBody[0].first > Field::col || snakeBody[0].second < 0 || snakeBody[0].second > Field::row) {
+				return true;
+			}
+			return false;
 		}
 
 
