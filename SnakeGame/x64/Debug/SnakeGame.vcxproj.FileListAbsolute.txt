@@ -1,0 +1,2 @@
+J:\SHIHAB\Study\Programming-Projects\C++\RayLib\SnakeGame\x64\Debug\raylib.dll
+J:\SHIHAB\Study\Programming-Projects\C++\RayLib\SnakeGame\x64\Debug\glfw3.dll

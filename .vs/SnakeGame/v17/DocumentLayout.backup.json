@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\Snake.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Utility.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\Utility.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Field.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\Field.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A0A7749C-CE3C-4A13-A555-46E4D17480E3}|SnakeGame\\SnakeGame.vcxproj|solutionrelative:SnakeGame\\SnakeGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SnakeGame.cpp",
+              "DocumentMoniker": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp",
+              "RelativeDocumentMoniker": "SnakeGame\\SnakeGame.cpp",
+              "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\SnakeGame.cpp",
+              "RelativeToolTip": "SnakeGame\\SnakeGame.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA2wBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-23T16:49:07.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Snake.hpp",
+              "DocumentMoniker": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp",
+              "RelativeDocumentMoniker": "SnakeGame\\Snake.hpp",
+              "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Snake.hpp",
+              "RelativeToolTip": "SnakeGame\\Snake.hpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-23T17:14:53.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Field.hpp",
+              "DocumentMoniker": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Field.hpp",
+              "RelativeDocumentMoniker": "SnakeGame\\Field.hpp",
+              "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Field.hpp",
+              "RelativeToolTip": "SnakeGame\\Field.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-23T17:15:06.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Utility.hpp",
+              "DocumentMoniker": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Utility.hpp",
+              "RelativeDocumentMoniker": "SnakeGame\\Utility.hpp",
+              "ToolTip": "J:\\SHIHAB\\Study\\Programming-Projects\\C\u002B\u002B\\RayLib\\SnakeGame\\SnakeGame\\Utility.hpp",
+              "RelativeToolTip": "SnakeGame\\Utility.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-23T16:51:28.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
