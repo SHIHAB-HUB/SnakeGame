@@ -32,6 +32,7 @@ class Snake {
 		void reset() {
 			snakeBody.clear();
 			direction = Direction::Left;
+			ate = false;
 			snakeBody.push_front({ 16, 16 });
 			snakeBody.push_back({ 17, 16 });
 			snakeBody.push_back({ 18, 16 });
@@ -108,7 +109,7 @@ class Snake {
 					return true;
 				}
 			}
-			if (snakeBody[0].first < 0 || snakeBody[0].first > Field::col || snakeBody[0].second < 0 || snakeBody[0].second > Field::row) {
+			if (snakeBody[0].first < 0 || snakeBody[0].first >= Field::col || snakeBody[0].second < 0 || snakeBody[0].second >= Field::row) {
 				return true;
 			}
 			return false;

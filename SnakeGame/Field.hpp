@@ -7,8 +7,8 @@ class Field {
 public:
 
 	static constexpr int side = 25;
-	static constexpr int col = SCREENWIDTH / 25;
-	static constexpr int row = SCREENHEIGHT / 25;
+	static constexpr int col = SCREENWIDTH / side;
+	static constexpr int row = SCREENHEIGHT / side;
 
 	Color gridGray = { 181, 181, 181, 100 };
 
