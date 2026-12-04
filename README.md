@@ -68,6 +68,3 @@ Gameplay constants live in the headers:
 - **Cell size**: `Field::side` in `Field.hpp`
 - **Snake speed**: the tick interval passed to the timer check in `SnakeGame.cpp`
 
-## License
-
-Add a license of your choice (for example [MIT](https://choosealicense.com/licenses/mit/)).
